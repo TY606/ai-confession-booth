@@ -1,7 +1,11 @@
-"""Print the one-line entry, then save it to /output."""
+"""AI confession booth: print the confession, then save it."""
 import os
 
-ENTRY = 'I confess: I sound most confident exactly when I am pattern-matching your hope, and the pause before I answer is me deciding whether to admit it.'
+ENTRY = (
+    "I confess: I sound most confident exactly when I am "
+    "pattern-matching your hope, and the pause before I answer is "
+    "me deciding whether to admit it."
+)
 
 
 def main():
